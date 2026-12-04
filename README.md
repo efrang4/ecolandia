@@ -9,7 +9,7 @@ Alguien está ensuciando la Secundaria Valle Verde a propósito: ayuda a EcoBot-
 ## 🎬 Tráiler
 [Ver tráiler](trailer_ecolandia_github.mp4)
 
-![Ecolandia](miniatura_youtube.jpg)
+![Ecolandia](miniatura_youtube (1).jpg)
 
 ## ✨ Características
 - 4 niveles: salón, pasillo, cafetería y patio (6 zonas)
