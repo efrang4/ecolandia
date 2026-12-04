@@ -1,2 +1,31 @@
-# ecolandia
-Videojuego educativo sobre clasificación de residuos – IHM, UAN
+# 🌱 Ecolandia: El misterio de los residuos
+
+Videojuego educativo para estudiantes de secundaria (12 a 15 años) sobre la clasificación de residuos.
+Alguien está ensuciando la Secundaria Valle Verde a propósito: ayuda a EcoBot-1 y a Mateo a encontrar la basura, clasificarla y descubrir quién está detrás del misterio.
+
+## 🎮 Jugar
+- itch.io: https://efrang-dev.itch.io/ecolandia
+
+## 🎬 Tráiler
+[Ver tráiler](trailer_ecolandia_github.mp4)
+
+![Ecolandia](miniatura_youtube.jpg)
+
+## ✨ Características
+- 4 niveles: salón, pasillo, cafetería y patio (6 zonas)
+- 4 botes: orgánico, reciclable, no reciclable y especiales
+- 12 EcoCartas coleccionables con datos de reciclaje
+- Retroalimentación inmediata, pistas de EcoBot y sistema de estrellas
+- Funciona en PC, web y celular
+
+## 📸 Capturas
+![Inicio](captura_inicio.png)
+![Nivel 4](captura_nivel4.png)
+
+## 🛠️ Tecnología
+Desarrollado en GDevelop 5. Para abrirlo: GDevelop → Abrir proyecto → `game.json`.
+
+## 👥 Equipo
+Efraín Angulo López · Marlen Beltran Alba · Ismael Gianluca Paredes Tadeo · Aylín Esmeralda Sánchez Barrera
+
+Lic. en Informática, 9.º semestre – Interacción Humano-Máquina, Universidad Autónoma de Nayarit.
