@@ -7,9 +7,9 @@ Alguien está ensuciando la Secundaria Valle Verde a propósito: ayuda a EcoBot-
 - itch.io: https://efrang-dev.itch.io/ecolandia
 
 ## 🎬 Tráiler
-[![Ver tráiler de Ecolandia](miniatura_youtube%20%281%29.jpg)](trailer_ecolandia_github.mp4?raw=true)
+[![Ver tráiler de Ecolandia](miniatura_youtube%20%281%29.jpg)](https://youtu.be/JenU_ZQNwaY)
 
-👆 Toca la imagen para ver el tráiler.
+👆 Toca la imagen para ver el tráiler en YouTube.
 
 ## ✨ Características
 - 4 niveles: salón, pasillo, cafetería y patio (6 zonas)
