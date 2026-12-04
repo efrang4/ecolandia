@@ -7,7 +7,7 @@ Alguien está ensuciando la Secundaria Valle Verde a propósito: ayuda a EcoBot-
 - itch.io: https://efrang-dev.itch.io/ecolandia
 
 ## 🎬 Tráiler
-[Ver tráiler](trailer_ecolandia_github.mp4)
+![Ver tráiler](trailer_ecolandia_github.mp4)
 
 ![Ecolandia](miniatura_youtube (1).jpg)
 
