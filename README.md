@@ -29,3 +29,13 @@ Desarrollado en GDevelop 5. Para abrirlo: GDevelop → Abrir proyecto → `game.
 Efraín Angulo López · Marlen Beltran Alba · Ismael Gianluca Paredes Tadeo · Aylín Esmeralda Sánchez Barrera
 
 Lic. en Informática, 9.º semestre – Interacción Humano-Máquina, Universidad Autónoma de Nayarit.
+
+
+
+Los archivos correspondientes a la versión final de Ecolandia: El misterio de los residuos se encuentran disponibles en la sección Releases de este repositorio.
+Para descargar los archivos:
+Ingresa al apartado Releases, ubicado en la parte derecha de esta página. o da click al siguiente enlace
+https://github.com/efrang4/ecolandia/releases/tag/1.0.0
+Selecciona la publicación Ecolandia: El misterio de los residuos - Versión final 1.0.0.
+En la sección Assets, encontrarás los archivos comprimidos disponibles para descargar.
+
